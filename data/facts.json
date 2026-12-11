@@ -1,0 +1,542 @@
+[
+ {
+  "id": "visakhapatnam",
+  "hq": "Visakhapatnam",
+  "population": 4290589,
+  "area_km2": null,
+  "fact": "This coastal district on the Bay of Bengal is known for its seaside Beach Road, where the old port lighthouse still draws evening strollers.",
+  "fact_hi": "बंगाल की खाड़ी के तट पर बसा यह ज़िला अपनी समुद्र किनारे वाली बीच रोड के लिए जाना जाता है, जहाँ पुराना बंदरगाह लाइटहाउस आज भी शाम को सैर करने वालों को खींचता है।",
+  "source": "https://en.wikipedia.org/wiki/Visakhapatnam_district"
+ },
+ {
+  "id": "chittoor",
+  "hq": "Chittoor",
+  "population": 4174064,
+  "area_km2": null,
+  "fact": "A major market for mangoes and peanuts, the district also has Kaigal Falls near Palamaner, a roughly 40-foot waterfall that flows in every season.",
+  "fact_hi": "आम और मूँगफली का यह बड़ा बाज़ार वाला ज़िला पलमनेर के पास कैगल जलप्रपात के लिए भी जाना जाता है, जो लगभग 40 फ़ुट ऊँचा है और हर मौसम में बहता है।",
+  "source": "https://en.wikipedia.org/wiki/Chittoor_district"
+ },
+ {
+  "id": "tawang",
+  "hq": "Tawang",
+  "population": 49977,
+  "area_km2": 2172,
+  "fact": "Reaching this high Himalayan district means crossing Sela Pass, over 4,100 metres up and snowbound most of the year, while Chumi Gyatse Falls tumble down nearby slopes.",
+  "fact_hi": "इस ऊँचे हिमालयी ज़िले तक पहुँचने के लिए सेला दर्रा पार करना पड़ता है, जो 4,100 मीटर से ऊँचा है और साल के ज़्यादातर समय बर्फ़ से ढका रहता है; पास की ढलानों पर छुमी ग्यात्से झरने गिरते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Tawang_district"
+ },
+ {
+  "id": "kamrup-metro",
+  "hq": "Guwahati",
+  "population": 1253938,
+  "area_km2": 1527.84,
+  "fact": "Built around Guwahati, this compact district is overwhelmingly urban, with over four in five residents living in towns, and Nilachal Hill offers sweeping views over the city.",
+  "fact_hi": "गुवाहाटी के इर्द-गिर्द बसा यह छोटा-सा ज़िला बेहद शहरी है, जहाँ हर पाँच में से चार से ज़्यादा लोग शहरों में रहते हैं, और नीलाचल पहाड़ी से पूरे शहर का खुला नज़ारा दिखता है।",
+  "source": "https://en.wikipedia.org/wiki/Kamrup_Metropolitan_district"
+ },
+ {
+  "id": "golaghat",
+  "hq": "Golaghat",
+  "population": 1066888,
+  "area_km2": 3502,
+  "fact": "Its name joins 'gola' (market) and 'ghat' (river port), and it shares Kaziranga National Park, famous for its one-horned rhinoceroses.",
+  "fact_hi": "इसका नाम 'गोला' (बाज़ार) और 'घाट' (नदी बंदरगाह) से मिलकर बना है, और काज़ीरंगा राष्ट्रीय उद्यान, जो एक सींग वाले गैंडों के लिए मशहूर है, इसी ज़िले में भी फैला है।",
+  "source": "https://en.wikipedia.org/wiki/Golaghat_district"
+ },
+ {
+  "id": "patna",
+  "hq": "Patna",
+  "population": 5838465,
+  "area_km2": 3202,
+  "fact": "Bounded by the Ganges to the north and the Son to the west, the district is home to the dome-shaped Golghar and the Digha–Sonpur bridge.",
+  "fact_hi": "उत्तर में गंगा और पश्चिम में सोन नदी से घिरे इस ज़िले में गुंबदनुमा गोलघर और दीघा–सोनपुर पुल स्थित हैं।",
+  "source": "https://en.wikipedia.org/wiki/Patna_district"
+ },
+ {
+  "id": "rohtas",
+  "hq": "Sasaram",
+  "population": 2959918,
+  "area_km2": 3847.82,
+  "fact": "Nicknamed the 'Rice Bowl of Bihar', the district also holds the Kaimur Wildlife Sanctuary, the hilltop Rohtasgarh Fort and the Dhua Kund waterfall.",
+  "fact_hi": "'बिहार का धान का कटोरा' कहलाने वाले इस ज़िले में कैमूर वन्यजीव अभयारण्य, पहाड़ी पर बना रोहतासगढ़ किला और धुआँ कुंड जलप्रपात भी हैं।",
+  "source": "https://en.wikipedia.org/wiki/Rohtas_district"
+ },
+ {
+  "id": "raipur",
+  "hq": "Raipur",
+  "population": null,
+  "area_km2": null,
+  "fact": "During the green-season festival of Hareli, children here stride about on bamboo stilts called 'gedi' and race each other on them.",
+  "fact_hi": "हरियाली के त्योहार हरेली के दौरान यहाँ बच्चे 'गेड़ी' नाम की बाँस की बैसाखियों पर चलते हैं और उन पर दौड़ लगाते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Raipur_district"
+ },
+ {
+  "id": "kanker",
+  "hq": "Kanker",
+  "population": 748941,
+  "area_km2": 6432,
+  "fact": "Local artisans here are known for teak wood carving, bell-metal work, terracotta and bamboo crafts, and the Doodh river forms a trio of waterfalls near Malajkudum.",
+  "fact_hi": "यहाँ के कारीगर सागौन की लकड़ी की नक्काशी, बेल-मेटल, टेराकोटा और बाँस के काम के लिए जाने जाते हैं, और मलाजकुडुम के पास दूध नदी तीन झरने बनाती है।",
+  "source": "https://en.wikipedia.org/wiki/Kanker_district"
+ },
+ {
+  "id": "north-goa",
+  "hq": "Panaji",
+  "population": 818008,
+  "area_km2": 1736,
+  "fact": "Lined with beaches such as Calangute, Anjuna and Arambol, the district also has river islands like Chorao and Divar that are reached by ferry.",
+  "fact_hi": "कलंगुट, अंजुना और अरामबोल जैसे समुद्र तटों वाले इस ज़िले में चोराओ और दिवार जैसे नदी द्वीप भी हैं, जहाँ फ़ेरी से पहुँचा जाता है।",
+  "source": "https://en.wikipedia.org/wiki/North_Goa_district"
+ },
+ {
+  "id": "ahmedabad",
+  "hq": "Ahmedabad",
+  "population": 7214225,
+  "area_km2": null,
+  "fact": "Besides Kankaria Lake and the Sabarmati riverfront, the district holds the Harappan port site of Lothal and the Nal Sarovar bird sanctuary.",
+  "fact_hi": "कांकरिया झील और साबरमती के किनारे के अलावा इस ज़िले में हड़प्पाकालीन बंदरगाह स्थल लोथल और नल सरोवर पक्षी अभयारण्य भी हैं।",
+  "source": "https://en.wikipedia.org/wiki/Ahmedabad_district"
+ },
+ {
+  "id": "kutch",
+  "hq": "Bhuj",
+  "population": 2092371,
+  "area_km2": 45674,
+  "fact": "India's largest district, it is famed for the white salt flats of the Rann, mirror-studded embroidery, Rogan painting and the Harappan city of Dholavira.",
+  "fact_hi": "भारत का सबसे बड़ा ज़िला, जो रण के सफ़ेद नमक के मैदानों, शीशे जड़ी कढ़ाई, रोगन चित्रकला और हड़प्पाकालीन नगर धोलावीरा के लिए प्रसिद्ध है।",
+  "source": "https://en.wikipedia.org/wiki/Kutch_district"
+ },
+ {
+  "id": "gurugram",
+  "hq": "Gurugram",
+  "population": 1514432,
+  "area_km2": 1258,
+  "fact": "Leopards still roam the Aravalli foothills here, and lakes like Damdama, some formed in old mine pits, attract migratory birds.",
+  "fact_hi": "यहाँ अरावली की तलहटी में आज भी तेंदुए घूमते हैं, और दमदमा जैसी झीलें, जिनमें से कुछ पुरानी खदानों के गड्ढों में बनी हैं, प्रवासी पक्षियों को आकर्षित करती हैं।",
+  "source": "https://en.wikipedia.org/wiki/Gurgaon_district"
+ },
+ {
+  "id": "rohtak",
+  "hq": "Rohtak",
+  "population": 1061204,
+  "area_km2": 1745,
+  "fact": "Though it has no perennial river, a web of canals waters this district, where about 83 percent of the land is farmed with wheat, gram, sugarcane and bajra.",
+  "fact_hi": "हालाँकि यहाँ कोई सदानीरा नदी नहीं है, फिर भी नहरों का जाल इस ज़िले को सींचता है, जहाँ लगभग 83 प्रतिशत ज़मीन पर गेहूँ, चना, गन्ना और बाजरा उगाया जाता है।",
+  "source": "https://en.wikipedia.org/wiki/Rohtak_district"
+ },
+ {
+  "id": "shimla",
+  "hq": "Shimla",
+  "population": 814010,
+  "area_km2": 5131,
+  "fact": "Called the 'Queen of Hills', the district climbs from under 1,000 metres to about 4,500 metres, with spots like Tani Jubbar Lake near Narkanda.",
+  "fact_hi": "'पहाड़ों की रानी' कहलाने वाला यह ज़िला 1,000 मीटर से कम ऊँचाई से लगभग 4,500 मीटर तक फैला है, और नारकंडा के पास तानी जुब्बड़ झील जैसी जगहें यहाँ हैं।",
+  "source": "https://en.wikipedia.org/wiki/Shimla_district"
+ },
+ {
+  "id": "kullu",
+  "hq": "Kullu",
+  "population": 437903,
+  "area_km2": 5503,
+  "fact": "Known as the 'Valley of the Gods', Kullu along the Beas is famed for handloom Kullu shawls and its week-long Dussehra fair at Dhalpur.",
+  "fact_hi": "'देवताओं की घाटी' कहलाने वाला ब्यास किनारे बसा कुल्लू हथकरघा कुल्लू शॉलों और ढालपुर मैदान में लगने वाले हफ़्ते भर के दशहरा मेले के लिए प्रसिद्ध है।",
+  "source": "https://en.wikipedia.org/wiki/Kullu_district"
+ },
+ {
+  "id": "dhanbad",
+  "hq": "Dhanbad",
+  "population": 2684487,
+  "area_km2": 2040,
+  "fact": "Nicknamed the 'Coal Capital of India', the district is also home to the Maithon dam on the Barakar and the Panchet dam on the Damodar.",
+  "fact_hi": "'भारत की कोयला राजधानी' कहलाने वाले इस ज़िले में बराकर नदी पर मैथन बाँध और दामोदर नदी पर पंचेत बाँध भी हैं।",
+  "source": "https://en.wikipedia.org/wiki/Dhanbad_district"
+ },
+ {
+  "id": "ranchi",
+  "hq": "Ranchi",
+  "population": 2914253,
+  "area_km2": 5097,
+  "fact": "Perched on the Chota Nagpur plateau, Ranchi is called the 'City of Waterfalls' for nearby cascades such as Dassam, Hundru, Jonha and Panchghagh.",
+  "fact_hi": "छोटानागपुर पठार पर बसा राँची पास के दसम, हुंडरू, जोन्हा और पंचघाघ जैसे झरनों के कारण 'झरनों का शहर' कहलाता है।",
+  "source": "https://en.wikipedia.org/wiki/Ranchi_district"
+ },
+ {
+  "id": "bengaluru-urban",
+  "hq": "Bengaluru",
+  "population": 9621551,
+  "area_km2": 2196,
+  "fact": "Karnataka's most densely populated district enjoys a mild climate and, by one national survey, counts some 580 wetlands within its borders.",
+  "fact_hi": "कर्नाटक का सबसे घनी आबादी वाला यह ज़िला सुहावने मौसम वाला है, और एक राष्ट्रीय सर्वेक्षण के अनुसार इसकी सीमाओं में लगभग 580 आर्द्रभूमियाँ हैं।",
+  "source": "https://en.wikipedia.org/wiki/Bangalore_Urban_district"
+ },
+ {
+  "id": "mysuru",
+  "hq": "Mysuru",
+  "population": 3001127,
+  "area_km2": 6854,
+  "fact": "Once the seat of the Wodeyar kings, the district gave its name to the rich sweet Mysore pak and the delicate art of Mysore painting.",
+  "fact_hi": "कभी वोडेयार राजाओं की राजधानी रहे इस ज़िले के नाम पर ही घी से भरपूर मिठाई मैसूर पाक और नाज़ुक मैसूर चित्रकला का नाम पड़ा।",
+  "source": "https://en.wikipedia.org/wiki/Mysore_district"
+ },
+ {
+  "id": "udupi",
+  "hq": "Udupi",
+  "population": 1177361,
+  "area_km2": 3582,
+  "fact": "Udupi has about 98 km of Arabian Sea coastline, with Kapu Beach and the St. Mary's Islands near Malpe, and a long tradition of making Mangalore clay roof tiles.",
+  "fact_hi": "उडुपी के पास अरब सागर का लगभग 98 किलोमीटर लंबा तट है, जहाँ कापू बीच और मालपे के पास सेंट मैरीज़ द्वीप हैं, और यहाँ मैंगलोर मिट्टी की खपरैल बनाने की पुरानी परंपरा है।",
+  "source": "https://en.wikipedia.org/wiki/Udupi_district"
+ },
+ {
+  "id": "thiruvananthapuram",
+  "hq": "Thiruvananthapuram",
+  "population": 3301427,
+  "area_km2": 2192,
+  "fact": "The district runs about 78 km along the Arabian Sea, while Western Ghats forests around the Neyyar reservoir shelter lion-tailed macaques and Nilgiri langurs.",
+  "fact_hi": "यह ज़िला अरब सागर के किनारे लगभग 78 किलोमीटर तक फैला है, और नेय्यार जलाशय के आसपास पश्चिमी घाट के जंगलों में शेर-पूँछ मकाक और नीलगिरि लंगूर रहते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Thiruvananthapuram_district"
+ },
+ {
+  "id": "ernakulam",
+  "hq": "Kakkanad (Kochi)",
+  "population": 3282388,
+  "area_km2": 3063,
+  "fact": "Ernakulam grows more than half of Kerala's pineapples, and the Mangalavanam Bird Sanctuary in central Kochi is nicknamed the city's 'green lung'.",
+  "fact_hi": "एर्नाकुलम केरल के आधे से ज़्यादा अनानास उगाता है, और कोच्चि के बीचोंबीच मंगलवनम पक्षी अभयारण्य को शहर का 'हरा फेफड़ा' कहा जाता है।",
+  "source": "https://en.wikipedia.org/wiki/Ernakulam_district"
+ },
+ {
+  "id": "bhopal",
+  "hq": "Bhopal",
+  "population": 2371061,
+  "area_km2": 2772,
+  "fact": "The district is home to Van Vihar National Park, and its name is traditionally traced to 'Bhoj Pal', after the city's legendary founder.",
+  "fact_hi": "इस ज़िले में वन विहार राष्ट्रीय उद्यान है, और इसके नाम को परंपरागत रूप से 'भोज पाल' से जोड़ा जाता है, जो शहर के पौराणिक संस्थापक के नाम पर है।",
+  "source": "https://en.wikipedia.org/wiki/Bhopal_district"
+ },
+ {
+  "id": "indore",
+  "hq": "Indore",
+  "population": 3276697,
+  "area_km2": 3898,
+  "fact": "Indore's seven-storey Rajwada palace, built by the Holkars, blends Maratha, Mughal and French styles, and nearby Patalpani waterfall plunges about 300 feet.",
+  "fact_hi": "इंदौर का सात मंज़िला राजवाड़ा महल, जिसे होलकरों ने बनवाया, मराठा, मुग़ल और फ़्रांसीसी शैलियों का मेल है, और पास का पातालपानी झरना लगभग 300 फ़ुट नीचे गिरता है।",
+  "source": "https://en.wikipedia.org/wiki/Indore_district"
+ },
+ {
+  "id": "mumbai",
+  "hq": "Mumbai",
+  "population": 12442373,
+  "area_km2": 603,
+  "fact": "Combining the 'Island City' and suburban districts, Mumbai stretches from the Gateway of India near Colaba to the forests of Sanjay Gandhi National Park.",
+  "fact_hi": "'आइलैंड सिटी' और उपनगरीय ज़िले को मिलाकर, मुंबई कोलाबा के पास गेटवे ऑफ़ इंडिया से लेकर संजय गांधी राष्ट्रीय उद्यान के जंगलों तक फैली है।",
+  "source": "https://en.wikipedia.org/wiki/Mumbai_City_district"
+ },
+ {
+  "id": "pune",
+  "hq": "Pune",
+  "population": 9429408,
+  "area_km2": 15643,
+  "fact": "Pune is where mallakhamb pole gymnastics developed, and Bhor taluka grows Ambemohar, a fragrant rice with a mango-like aroma popular across Maharashtra.",
+  "fact_hi": "पुणे में खंभे पर की जाने वाली कसरत मल्लखंब विकसित हुई, और भोर तालुका में आंबेमोहर उगता है, जो आम जैसी ख़ुशबू वाला चावल है और पूरे महाराष्ट्र में पसंद किया जाता है।",
+  "source": "https://en.wikipedia.org/wiki/Pune_district"
+ },
+ {
+  "id": "nagpur",
+  "hq": "Nagpur",
+  "population": 4653570,
+  "area_km2": 9892,
+  "fact": "Called the 'Orange City' for its busy orange trade, Nagpur also has the Zero Mile marker indicating the geographical centre of India.",
+  "fact_hi": "संतरों के बड़े व्यापार के कारण 'ऑरेंज सिटी' कहलाने वाले नागपुर में भारत के भौगोलिक केंद्र को दर्शाने वाला ज़ीरो माइल स्तंभ भी है।",
+  "source": "https://en.wikipedia.org/wiki/Nagpur_district"
+ },
+ {
+  "id": "imphal-west",
+  "hq": "Lamphelpat",
+  "population": 517992,
+  "area_km2": 519,
+  "fact": "Imphal West is home to Mapal Kangjeibung, billed as the world's oldest living polo ground, honouring Sagol Kangjei, the Manipuri pony game behind modern polo.",
+  "fact_hi": "इम्फाल पश्चिम में मापल कांगजेइबुंग है, जिसे दुनिया का सबसे पुराना सक्रिय पोलो मैदान कहा जाता है; यह मणिपुरी टट्टुओं पर खेले जाने वाले सगोल कांगजेई से जुड़ा है, जिससे आधुनिक पोलो निकला।",
+  "source": "https://en.wikipedia.org/wiki/Imphal_West_district"
+ },
+ {
+  "id": "east-khasi-hills",
+  "hq": "Shillong",
+  "population": 825922,
+  "area_km2": 2748,
+  "fact": "Villagers in Kongthong call each other with whistled tunes, and the district also boasts Nohkalikai Falls near Sohra, one of India's tallest waterfalls.",
+  "fact_hi": "कोंगथोंग गाँव के लोग एक-दूसरे को सीटी की धुनों से पुकारते हैं, और इसी ज़िले में सोहरा के पास नोहकालिकाई झरना है, जो भारत के सबसे ऊँचे झरनों में से एक है।",
+  "source": "https://en.wikipedia.org/wiki/East_Khasi_Hills_district"
+ },
+ {
+  "id": "aizawl",
+  "hq": "Aizawl",
+  "population": 400309,
+  "area_km2": 3577,
+  "fact": "Aizawl city sits about 1,132 metres up among Mizoram's hills, and harvest festivals such as Chapchar Kut and Thalfavang Kut are celebrated with dishes like bamboo-shoot stew.",
+  "fact_hi": "आइज़ोल शहर मिज़ोरम की पहाड़ियों में लगभग 1,132 मीटर की ऊँचाई पर बसा है, और यहाँ चापचार कुट और थालफावांग कुट जैसे फ़सल उत्सव बाँस की कोंपलों के स्टू जैसे व्यंजनों के साथ मनाए जाते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Aizawl_district"
+ },
+ {
+  "id": "kohima",
+  "hq": "Kohima",
+  "population": 267988,
+  "area_km2": 1463,
+  "fact": "Known as Nagaland's 'First District', Kohima hosts the Hornbill Festival at Kisama Heritage Village, and nearby Dzüko Valley blooms with rhododendrons and wildflowers in winter.",
+  "fact_hi": "नागालैंड का 'पहला ज़िला' कहलाने वाला कोहिमा किसामा हेरिटेज विलेज में हॉर्नबिल महोत्सव की मेज़बानी करता है, और पास की द्ज़ुकू घाटी सर्दियों में बुरांस और जंगली फूलों से भर जाती है।",
+  "source": "https://en.wikipedia.org/wiki/Kohima_district"
+ },
+ {
+  "id": "puri",
+  "hq": "Puri",
+  "population": 1698730,
+  "area_km2": 3479,
+  "fact": "Puri is known for Pipili's colourful appliqué work and Raghurajpur's Pattachitra paintings, and its sandy coastal ridges separate Chilika Lake from the Bay of Bengal.",
+  "fact_hi": "पुरी पिपिली के रंग-बिरंगे एप्लिक काम और रघुराजपुर की पट्टचित्र चित्रकारी के लिए जाना जाता है, और इसके रेतीले तटीय टीले चिल्का झील को बंगाल की खाड़ी से अलग करते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Puri_district"
+ },
+ {
+  "id": "ganjam",
+  "hq": "Chhatrapur",
+  "population": 3529031,
+  "area_km2": 8206,
+  "fact": "Ganjam's coast includes the port of Gopalpur, and the district is famed for kewda, whose fragrant extracts are prized in perfumery.",
+  "fact_hi": "गंजाम के तट पर गोपालपुर बंदरगाह है, और यह ज़िला केवड़े के लिए मशहूर है, जिसके सुगंधित अर्क इत्र बनाने में बहुत पसंद किए जाते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Ganjam_district"
+ },
+ {
+  "id": "amritsar",
+  "hq": "Amritsar",
+  "population": 2490656,
+  "area_km2": 2683,
+  "fact": "This Majha-region border district is partly framed by the Ravi and Beas rivers and is home to Gobindgarh Fort, rebuilt by Maharaja Ranjit Singh.",
+  "fact_hi": "माझा क्षेत्र का यह सीमावर्ती ज़िला आंशिक रूप से रावी और ब्यास नदियों से घिरा है, और यहाँ महाराजा रणजीत सिंह द्वारा फिर से बनवाया गया गोबिंदगढ़ क़िला है।",
+  "source": "https://en.wikipedia.org/wiki/Amritsar_district"
+ },
+ {
+  "id": "ludhiana",
+  "hq": "Ludhiana",
+  "population": 3498739,
+  "area_km2": 3767,
+  "fact": "Named after the Lodhi dynasty, Ludhiana is a busy hub for hosiery, bicycle parts and women's footwear, with around 10,000 small shoe-making units.",
+  "fact_hi": "लोदी वंश के नाम पर बसा लुधियाना होज़री, साइकिल के पुर्ज़ों और महिलाओं के जूतों का बड़ा केंद्र है, जहाँ जूते बनाने की लगभग 10,000 छोटी इकाइयाँ हैं।",
+  "source": "https://en.wikipedia.org/wiki/Ludhiana_district"
+ },
+ {
+  "id": "jaipur",
+  "hq": "Jaipur",
+  "population": 6626178,
+  "area_km2": 11143,
+  "fact": "Founded in 1727 and named after Sawai Jai Singh II, Jaipur sits among the Aravalli hills and holds Amber Fort, Hawa Mahal, Jal Mahal and Jantar Mantar.",
+  "fact_hi": "1727 में बसाया गया और सवाई जयसिंह द्वितीय के नाम पर रखा गया जयपुर अरावली की पहाड़ियों के बीच है, और यहाँ आमेर क़िला, हवा महल, जल महल और जंतर मंतर हैं।",
+  "source": "https://en.wikipedia.org/wiki/Jaipur_district"
+ },
+ {
+  "id": "jaisalmer",
+  "hq": "Jaisalmer",
+  "population": 669919,
+  "area_km2": 38401,
+  "fact": "Set among the Thar Desert's tall sand hills, Jaisalmer hosts the yearly Maru Mahotsav and lends its name to Strophodus jaisalmerensis, a Jurassic shark found there.",
+  "fact_hi": "थार रेगिस्तान के ऊँचे रेत के टीलों में बसा जैसलमेर हर साल मरु महोत्सव मनाता है, और यहाँ मिली जुरासिक काल की शार्क स्ट्रोफ़ोडस जैसलमेरेन्सिस का नाम इसी पर रखा गया है।",
+  "source": "https://en.wikipedia.org/wiki/Jaisalmer_district"
+ },
+ {
+  "id": "gangtok",
+  "hq": "Gangtok",
+  "population": 283583,
+  "area_km2": 954,
+  "fact": "East Sikkim is home to Tsomgo Lake and the high Nathu La pass, a historic trade route towards Tibet, in the land of the red panda and rhododendron.",
+  "fact_hi": "पूर्वी सिक्किम में त्सोमगो झील और ऊँचा नाथु ला दर्रा है, जो तिब्बत की ओर जाने वाला ऐतिहासिक व्यापार मार्ग रहा है, और यह लाल पांडा व बुरांस का इलाका है।",
+  "source": "https://en.wikipedia.org/wiki/East_Sikkim_district"
+ },
+ {
+  "id": "chennai",
+  "hq": "Chennai",
+  "population": 4646732,
+  "area_km2": 175,
+  "fact": "Called the 'Gateway of South India', Chennai sits on the Coromandel Coast and has Guindy National Park, one of the few national parks inside a city.",
+  "fact_hi": "'दक्षिण भारत का प्रवेश द्वार' कहलाने वाला चेन्नई कोरोमंडल तट पर बसा है, और यहाँ गिंडी राष्ट्रीय उद्यान है, जो किसी शहर के भीतर स्थित गिने-चुने राष्ट्रीय उद्यानों में से एक है।",
+  "source": "https://en.wikipedia.org/wiki/Chennai_district"
+ },
+ {
+  "id": "coimbatore",
+  "hq": "Coimbatore",
+  "population": 3458045,
+  "area_km2": 4723,
+  "fact": "Nicknamed the 'Manchester of South India' for its textile mills, the district is also where kaalaan, a spicy street-side mushroom dish, was born.",
+  "fact_hi": "कपड़ा मिलों के कारण 'दक्षिण भारत का मैनचेस्टर' कहलाने वाला यह ज़िला कालान का भी जन्मस्थान है, जो मशरूम से बना एक चटपटा सड़क-किनारे का व्यंजन है।",
+  "source": "https://en.wikipedia.org/wiki/Coimbatore_district"
+ },
+ {
+  "id": "hyderabad",
+  "hq": "Hyderabad",
+  "population": 3943323,
+  "area_km2": 217,
+  "fact": "Telangana's smallest district by area is also its most densely populated, and it holds the old city around the iconic Charminar.",
+  "fact_hi": "क्षेत्रफल में तेलंगाना का सबसे छोटा यह ज़िला राज्य का सबसे घना बसा ज़िला भी है, और इसमें प्रसिद्ध चारमीनार के आसपास का पुराना शहर आता है।",
+  "source": "https://en.wikipedia.org/wiki/Hyderabad_district,_India"
+ },
+ {
+  "id": "warangal",
+  "hq": "Warangal",
+  "population": 3512576,
+  "area_km2": 12846,
+  "fact": "The four massive carved stone gateways of Warangal Fort, left by the Kakatiya dynasty, are among the district's best-known landmarks.",
+  "fact_hi": "काकतीय राजवंश द्वारा बनवाए गए वरंगल क़िले के चार विशाल नक़्क़ाशीदार पत्थर के तोरण इस ज़िले की सबसे जानी-मानी पहचान हैं।",
+  "source": "https://en.wikipedia.org/wiki/Warangal_district"
+ },
+ {
+  "id": "west-tripura",
+  "hq": "Agartala",
+  "population": 1725739,
+  "area_km2": 2993,
+  "fact": "Home to the state capital Agartala, the district as it stood in 2011 also took in the Sipahijola Wildlife Sanctuary, set up in 1987.",
+  "fact_hi": "राज्य की राजधानी अगरतला वाला यह ज़िला 2011 की सीमाओं में 1987 में स्थापित सिपाहीजला वन्यजीव अभयारण्य को भी समेटे हुए था।",
+  "source": "https://en.wikipedia.org/wiki/West_Tripura_district"
+ },
+ {
+  "id": "lucknow",
+  "hq": "Lucknow",
+  "population": 4589838,
+  "area_km2": 2528,
+  "fact": "Known as the 'City of Nawabs', Lucknow district is famous for Dasheri mangoes grown in the orchards around Malihabad and Kakori.",
+  "fact_hi": "'नवाबों का शहर' कहलाने वाला लखनऊ ज़िला मलिहाबाद और काकोरी के बाग़ों में उगने वाले दशहरी आमों के लिए मशहूर है।",
+  "source": "https://en.wikipedia.org/wiki/Lucknow_district"
+ },
+ {
+  "id": "agra",
+  "hq": "Agra",
+  "population": 4418797,
+  "area_km2": 4027,
+  "fact": "Besides the Taj Mahal, the district holds the red-sandstone city of Fatehpur Sikri, and its native tongue is Braj Bhasha.",
+  "fact_hi": "ताजमहल के अलावा इस ज़िले में लाल बलुआ पत्थर से बना फ़तेहपुर सीकरी भी है, और यहाँ की मूल बोली ब्रज भाषा है।",
+  "source": "https://en.wikipedia.org/wiki/Agra_district"
+ },
+ {
+  "id": "kanpur-nagar",
+  "hq": "Kanpur",
+  "population": 4581268,
+  "area_km2": 3155,
+  "fact": "Sitting on the banks of the Ganga, Kanpur was once spelled Cawnpore, and its local Awadhi dialect is often called Kanpuriya.",
+  "fact_hi": "गंगा के किनारे बसे कानपुर को कभी 'कॉनपोर' लिखा जाता था, और यहाँ की स्थानीय अवधी बोली को अक्सर कनपुरिया कहा जाता है।",
+  "source": "https://en.wikipedia.org/wiki/Kanpur_Nagar_district"
+ },
+ {
+  "id": "meerut",
+  "hq": "Meerut",
+  "population": 3443689,
+  "area_km2": 2522,
+  "fact": "Formed in 1818, Meerut district sits on very fertile plains known for wheat, sugarcane and vegetables, and includes the ancient town of Hastinapur.",
+  "fact_hi": "1818 में बना मेरठ ज़िला गेहूँ, गन्ने और सब्ज़ियों के लिए जाने जाने वाले बेहद उपजाऊ मैदानों पर बसा है, और प्राचीन नगर हस्तिनापुर भी इसी में है।",
+  "source": "https://en.wikipedia.org/wiki/Meerut_district"
+ },
+ {
+  "id": "dehradun",
+  "hq": "Dehradun",
+  "population": 1696694,
+  "area_km2": 3088,
+  "fact": "Stretching from the Ganga in the east to the Yamuna in the west, Dehradun district is known for its basmati rice and litchi orchards.",
+  "fact_hi": "पूर्व में गंगा से पश्चिम में यमुना तक फैला देहरादून ज़िला अपने बासमती चावल और लीची के बाग़ों के लिए जाना जाता है।",
+  "source": "https://en.wikipedia.org/wiki/Dehradun_district"
+ },
+ {
+  "id": "nainital",
+  "hq": "Nainital",
+  "population": 954605,
+  "area_km2": 3860,
+  "fact": "The district pairs the boat-dotted Naini Lake in its hill town with part of Jim Corbett National Park in its forested foothills.",
+  "fact_hi": "इस ज़िले में एक ओर पहाड़ी शहर की नावों से भरी नैनी झील है, तो दूसरी ओर जंगल से ढकी तलहटी में जिम कॉर्बेट राष्ट्रीय उद्यान का हिस्सा।",
+  "source": "https://en.wikipedia.org/wiki/Nainital_district"
+ },
+ {
+  "id": "kolkata",
+  "hq": "Kolkata",
+  "population": 4496694,
+  "area_km2": 206.08,
+  "fact": "Kolkata still runs trams, electrified back in 1902, while the nearby East Kolkata Wetlands keep its kitchens stocked with fresh fish and vegetables.",
+  "fact_hi": "कोलकाता में आज भी ट्राम चलती हैं, जो 1902 में बिजली से चलने लगी थीं, और पास के पूर्वी कोलकाता वेटलैंड्स इसकी रसोइयों को ताज़ी मछली और सब्ज़ियाँ देते हैं।",
+  "source": "https://en.wikipedia.org/wiki/Kolkata_district"
+ },
+ {
+  "id": "darjeeling",
+  "hq": "Darjeeling",
+  "population": 1846823,
+  "area_km2": 3149,
+  "fact": "Famous for Darjeeling tea and its little Himalayan toy train, the district offers views of Kangchenjunga from Tiger Hill; in 2011 it still included Kalimpong.",
+  "fact_hi": "दार्जिलिंग चाय और हिमालय की छोटी टॉय ट्रेन के लिए मशहूर इस ज़िले में टाइगर हिल से कंचनजंगा दिखता है; 2011 में कालिम्पोंग भी इसी का हिस्सा था।",
+  "source": "https://en.wikipedia.org/wiki/Darjeeling_district"
+ },
+ {
+  "id": "south-andaman",
+  "hq": "Sri Vijaya Puram (Port Blair)",
+  "population": 238142,
+  "area_km2": 2980,
+  "fact": "This island district's tallest point, Mount Harriet, rises only 365 metres, and its capital soaks up around 3,000 mm of rain a year.",
+  "fact_hi": "इस द्वीपीय ज़िले की सबसे ऊँची चोटी माउंट हैरियट सिर्फ़ 365 मीटर ऊँची है, और इसकी राजधानी में हर साल लगभग 3,000 मिमी बारिश होती है।",
+  "source": "https://southandaman.nic.in/?p=1532"
+ },
+ {
+  "id": "chandigarh",
+  "hq": "Chandigarh",
+  "population": 1055450,
+  "area_km2": 114,
+  "fact": "Planned by Le Corbusier, Chandigarh is home to Nek Chand's Rock Garden, a sculpture park built from rocks and discarded scrap.",
+  "fact_hi": "ले कॉर्बूज़िए की योजना से बने चंडीगढ़ में नेक चंद का रॉक गार्डन है, जो पत्थरों और फेंके गए कबाड़ से बनाया गया एक मूर्ति उद्यान है।",
+  "source": "https://en.wikipedia.org/wiki/Chandigarh"
+ },
+ {
+  "id": "daman-diu",
+  "hq": "Daman",
+  "population": 243247,
+  "area_km2": 111,
+  "fact": "Its two parts, Daman and Diu Island, face each other across the Gulf of Khambhat yet lie about 650 km apart by road.",
+  "fact_hi": "इसके दो हिस्से, दमन और दीव द्वीप, खंभात की खाड़ी के आर-पार आमने-सामने हैं, फिर भी सड़क से इनके बीच लगभग 650 किमी की दूरी है।",
+  "source": "https://www.censusindia2011.com/daman-diu-population.html"
+ },
+ {
+  "id": "delhi",
+  "hq": "New Delhi",
+  "population": 16787941,
+  "area_km2": 1483,
+  "fact": "Delhi has three UNESCO World Heritage Sites, and Chandni Chowk's Paranthe Wali Gali has been frying stuffed parathas since the 1870s.",
+  "fact_hi": "दिल्ली में यूनेस्को की तीन विश्व धरोहरें हैं, और चांदनी चौक की पराँठे वाली गली 1870 के दशक से भरवाँ पराँठे तल रही है।",
+  "source": "https://census2011.co.in/census/state/delhi.html"
+ },
+ {
+  "id": "srinagar",
+  "hq": "Srinagar",
+  "population": 1236829,
+  "area_km2": 1979,
+  "fact": "Set beside the famous Dal Lake, Srinagar serves as the summer capital of Jammu and Kashmir.",
+  "fact_hi": "मशहूर डल झील के किनारे बसा श्रीनगर जम्मू-कश्मीर की ग्रीष्मकालीन राजधानी है।",
+  "source": "https://en.wikipedia.org/wiki/Srinagar_district"
+ },
+ {
+  "id": "leh",
+  "hq": "Leh",
+  "population": 133487,
+  "area_km2": 45110,
+  "fact": "Among the coldest and highest inhabited places on Earth, Leh district takes in the high-altitude lakes Pangong and Tso Moriri.",
+  "fact_hi": "धरती की सबसे ठंडी और सबसे ऊँची बसी जगहों में गिना जाने वाला लेह ज़िला पैंगोंग और त्सो मोरीरी जैसी ऊँचाई वाली झीलों को समेटे हुए है।",
+  "source": "https://www.censusindia2011.com/jammu-kashmir/lehladakh-population.html"
+ },
+ {
+  "id": "lakshadweep",
+  "hq": "Kavaratti",
+  "population": 64473,
+  "area_km2": 32.62,
+  "fact": "India's tiny coral archipelago has 36 islands and islets around vast lagoons, and tuna makes up most of its fishing catch.",
+  "fact_hi": "भारत का यह छोटा-सा मूंगा द्वीपसमूह विशाल लैगूनों के बीच 36 द्वीपों और टापुओं से बना है, और यहाँ पकड़ी जाने वाली ज़्यादातर मछली टूना होती है।",
+  "source": "https://en.wikipedia.org/wiki/Lakshadweep"
+ },
+ {
+  "id": "puducherry",
+  "hq": "Puducherry",
+  "population": 950289,
+  "area_km2": 293,
+  "fact": "Puducherry district is made up of 12 separate enclaves along the Bay of Bengal, and a small French-speaking community still lives here.",
+  "fact_hi": "पुदुच्चेरी ज़िला बंगाल की खाड़ी के किनारे 12 अलग-अलग टुकड़ों से मिलकर बना है, और यहाँ आज भी फ़्रांसीसी बोलने वाला एक छोटा समुदाय रहता है।",
+  "source": "https://en.wikipedia.org/wiki/Puducherry_district"
+ }
+]

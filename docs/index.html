@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kahaan? The daily guess-the-district game</title>
+<meta name="description" content="Guess the Indian district from weird but true local news. One puzzle a day.">
+<meta name="theme-color" content="#f6efe4">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📍</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon" id="btn-help" aria-label="How to play">?</button>
+  <div class="brand">
+    <h1>Kahaan<span>?</span></h1>
+    <p id="subtitle">Loading…</p>
+  </div>
+  <div class="top-right">
+    <button class="icon" id="btn-lang" aria-label="Switch clue language">हिं</button>
+    <button class="icon" id="btn-practice" aria-label="Practice past puzzles">↺</button>
+    <button class="icon" id="btn-stats" aria-label="Your stats">▦</button>
+  </div>
+</header>
+
+<main id="app">
+  <div id="mode-banner" class="mode-banner" hidden></div>
+  <section id="clues" aria-live="polite"></section>
+
+  <section class="map-wrap">
+    <div id="map" class="map" aria-label="Map of India's districts. Tap a district to pick it."></div>
+    <div class="map-tools">
+      <button class="icon small" id="zoom-in" aria-label="Zoom in">+</button>
+      <button class="icon small" id="zoom-out" aria-label="Zoom out">−</button>
+      <button class="icon small" id="zoom-reset" aria-label="Show all of India">⤢</button>
+    </div>
+    <div id="map-label" class="map-label" hidden></div>
+  </section>
+
+  <section id="guess-bar" class="guess-bar">
+    <div class="search">
+      <input id="search" type="search" placeholder="Tap the map or type a district" autocomplete="off" aria-label="Search districts">
+      <ul id="suggest" class="suggest" hidden></ul>
+    </div>
+    <button id="btn-guess" class="primary" disabled>Guess</button>
+  </section>
+  <p id="pick-hint" class="pick-hint"></p>
+
+  <ol id="guesses" class="guesses"></ol>
+  <section id="result" class="result" hidden></section>
+</main>
+
+<footer class="foot">
+  <p>Every clue is a real news story, retold. Sources are shown after each game.</p>
+  <p>Map: <a href="https://github.com/datameet/maps" rel="noopener">DataMeet</a>, Census 2011 districts, CC BY 2.5 India. District boundaries are from 2011, so some newer districts are part of their older parent.</p>
+  <p>No accounts, no tracking. Your streak lives only in this browser.</p>
+</footer>
+
+<dialog id="dlg" class="dlg">
+  <button class="icon close" id="dlg-close" aria-label="Close">✕</button>
+  <div id="dlg-body"></div>
+</dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

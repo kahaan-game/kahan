@@ -1,0 +1,674 @@
+[
+ {
+  "id": "visakhapatnam",
+  "name": "Visakhapatnam",
+  "state": "Andhra Pradesh",
+  "sheet_names": [
+   "Visakhapatnam"
+  ],
+  "map_codes": [
+   544
+  ]
+ },
+ {
+  "id": "chittoor",
+  "name": "Chittoor",
+  "state": "Andhra Pradesh",
+  "sheet_names": [
+   "Chittoor"
+  ],
+  "map_codes": [
+   554
+  ]
+ },
+ {
+  "id": "tawang",
+  "name": "Tawang",
+  "state": "Arunachal Pradesh",
+  "sheet_names": [
+   "Tawang"
+  ],
+  "map_codes": [
+   245
+  ]
+ },
+ {
+  "id": "kamrup-metro",
+  "name": "Kamrup Metropolitan",
+  "state": "Assam",
+  "sheet_names": [
+   "Kamrup Metropolitan"
+  ],
+  "map_codes": [
+   322
+  ]
+ },
+ {
+  "id": "golaghat",
+  "name": "Golaghat",
+  "state": "Assam",
+  "sheet_names": [
+   "Golaghat"
+  ],
+  "map_codes": [
+   313
+  ]
+ },
+ {
+  "id": "patna",
+  "name": "Patna",
+  "state": "Bihar",
+  "sheet_names": [
+   "Patna"
+  ],
+  "map_codes": [
+   230
+  ]
+ },
+ {
+  "id": "rohtas",
+  "name": "Rohtas",
+  "state": "Bihar",
+  "sheet_names": [
+   "Rohtas"
+  ],
+  "map_codes": [
+   234
+  ]
+ },
+ {
+  "id": "raipur",
+  "name": "Raipur",
+  "state": "Chhattisgarh",
+  "sheet_names": [
+   "Raipur"
+  ],
+  "map_codes": [
+   410
+  ]
+ },
+ {
+  "id": "kanker",
+  "name": "Kanker",
+  "state": "Chhattisgarh",
+  "sheet_names": [
+   "Kanker"
+  ],
+  "map_codes": [
+   413
+  ]
+ },
+ {
+  "id": "north-goa",
+  "name": "North Goa",
+  "state": "Goa",
+  "sheet_names": [
+   "North Goa"
+  ],
+  "map_codes": [
+   585
+  ]
+ },
+ {
+  "id": "ahmedabad",
+  "name": "Ahmedabad",
+  "state": "Gujarat",
+  "sheet_names": [
+   "Ahmedabad"
+  ],
+  "map_codes": [
+   474
+  ]
+ },
+ {
+  "id": "kutch",
+  "name": "Kutch",
+  "state": "Gujarat",
+  "sheet_names": [
+   "Kutch"
+  ],
+  "map_codes": [
+   468
+  ]
+ },
+ {
+  "id": "gurugram",
+  "name": "Gurugram",
+  "state": "Haryana",
+  "sheet_names": [
+   "Gurugram"
+  ],
+  "map_codes": [
+   86
+  ]
+ },
+ {
+  "id": "rohtak",
+  "name": "Rohtak",
+  "state": "Haryana",
+  "sheet_names": [
+   "Rohtak"
+  ],
+  "map_codes": [
+   82
+  ]
+ },
+ {
+  "id": "shimla",
+  "name": "Shimla",
+  "state": "Himachal Pradesh",
+  "sheet_names": [
+   "Shimla"
+  ],
+  "map_codes": [
+   33
+  ]
+ },
+ {
+  "id": "kullu",
+  "name": "Kullu",
+  "state": "Himachal Pradesh",
+  "sheet_names": [
+   "Kullu"
+  ],
+  "map_codes": [
+   26
+  ]
+ },
+ {
+  "id": "dhanbad",
+  "name": "Dhanbad",
+  "state": "Jharkhand",
+  "sheet_names": [
+   "Dhanbad"
+  ],
+  "map_codes": [
+   354
+  ]
+ },
+ {
+  "id": "ranchi",
+  "name": "Ranchi",
+  "state": "Jharkhand",
+  "sheet_names": [
+   "Ranchi"
+  ],
+  "map_codes": [
+   364
+  ]
+ },
+ {
+  "id": "bengaluru-urban",
+  "name": "Bengaluru Urban",
+  "state": "Karnataka",
+  "sheet_names": [
+   "Bengaluru Urban"
+  ],
+  "map_codes": [
+   572
+  ]
+ },
+ {
+  "id": "mysuru",
+  "name": "Mysuru",
+  "state": "Karnataka",
+  "sheet_names": [
+   "Mysuru"
+  ],
+  "map_codes": [
+   577
+  ]
+ },
+ {
+  "id": "udupi",
+  "name": "Udupi",
+  "state": "Karnataka",
+  "sheet_names": [
+   "Udupi"
+  ],
+  "map_codes": [
+   569
+  ]
+ },
+ {
+  "id": "thiruvananthapuram",
+  "name": "Thiruvananthapuram",
+  "state": "Kerala",
+  "sheet_names": [
+   "Thiruvananthapuram"
+  ],
+  "map_codes": [
+   601
+  ]
+ },
+ {
+  "id": "ernakulam",
+  "name": "Ernakulam",
+  "state": "Kerala",
+  "sheet_names": [
+   "Ernakulam"
+  ],
+  "map_codes": [
+   595
+  ]
+ },
+ {
+  "id": "bhopal",
+  "name": "Bhopal",
+  "state": "Madhya Pradesh",
+  "sheet_names": [
+   "Bhopal"
+  ],
+  "map_codes": [
+   444
+  ]
+ },
+ {
+  "id": "indore",
+  "name": "Indore",
+  "state": "Madhya Pradesh",
+  "sheet_names": [
+   "Indore"
+  ],
+  "map_codes": [
+   439
+  ]
+ },
+ {
+  "id": "mumbai",
+  "name": "Mumbai",
+  "state": "Maharashtra",
+  "sheet_names": [
+   "Mumbai"
+  ],
+  "map_codes": [
+   519,
+   518
+  ]
+ },
+ {
+  "id": "pune",
+  "name": "Pune",
+  "state": "Maharashtra",
+  "sheet_names": [
+   "Pune"
+  ],
+  "map_codes": [
+   521
+  ]
+ },
+ {
+  "id": "nagpur",
+  "name": "Nagpur",
+  "state": "Maharashtra",
+  "sheet_names": [
+   "Nagpur"
+  ],
+  "map_codes": [
+   505
+  ]
+ },
+ {
+  "id": "imphal-west",
+  "name": "Imphal West",
+  "state": "Manipur",
+  "sheet_names": [
+   "Imphal West"
+  ],
+  "map_codes": [
+   277
+  ]
+ },
+ {
+  "id": "east-khasi-hills",
+  "name": "East Khasi Hills",
+  "state": "Meghalaya",
+  "sheet_names": [
+   "East Khasi Hills"
+  ],
+  "map_codes": [
+   298
+  ]
+ },
+ {
+  "id": "aizawl",
+  "name": "Aizawl",
+  "state": "Mizoram",
+  "sheet_names": [
+   "Aizawl"
+  ],
+  "map_codes": [
+   283
+  ]
+ },
+ {
+  "id": "kohima",
+  "name": "Kohima",
+  "state": "Nagaland",
+  "sheet_names": [
+   "Kohima"
+  ],
+  "map_codes": [
+   270
+  ]
+ },
+ {
+  "id": "puri",
+  "name": "Puri",
+  "state": "Odisha",
+  "sheet_names": [
+   "Puri"
+  ],
+  "map_codes": [
+   387
+  ]
+ },
+ {
+  "id": "ganjam",
+  "name": "Ganjam",
+  "state": "Odisha",
+  "sheet_names": [
+   "Ganjam"
+  ],
+  "map_codes": [
+   388
+  ]
+ },
+ {
+  "id": "amritsar",
+  "name": "Amritsar",
+  "state": "Punjab",
+  "sheet_names": [
+   "Amritsar"
+  ],
+  "map_codes": [
+   49
+  ]
+ },
+ {
+  "id": "ludhiana",
+  "name": "Ludhiana",
+  "state": "Punjab",
+  "sheet_names": [
+   "Ludhiana"
+  ],
+  "map_codes": [
+   41
+  ]
+ },
+ {
+  "id": "jaipur",
+  "name": "Jaipur",
+  "state": "Rajasthan",
+  "sheet_names": [
+   "Jaipur"
+  ],
+  "map_codes": [
+   110
+  ]
+ },
+ {
+  "id": "jaisalmer",
+  "name": "Jaisalmer",
+  "state": "Rajasthan",
+  "sheet_names": [
+   "Jaisalmer"
+  ],
+  "map_codes": [
+   114
+  ]
+ },
+ {
+  "id": "gangtok",
+  "name": "Gangtok (East Sikkim)",
+  "state": "Sikkim",
+  "sheet_names": [
+   "Gangtok"
+  ],
+  "map_codes": [
+   244
+  ]
+ },
+ {
+  "id": "chennai",
+  "name": "Chennai",
+  "state": "Tamil Nadu",
+  "sheet_names": [
+   "Chennai"
+  ],
+  "map_codes": [
+   603
+  ]
+ },
+ {
+  "id": "coimbatore",
+  "name": "Coimbatore",
+  "state": "Tamil Nadu",
+  "sheet_names": [
+   "Coimbatore"
+  ],
+  "map_codes": [
+   632
+  ]
+ },
+ {
+  "id": "hyderabad",
+  "name": "Hyderabad",
+  "state": "Telangana",
+  "sheet_names": [
+   "Hyderabad"
+  ],
+  "map_codes": [
+   536
+  ]
+ },
+ {
+  "id": "warangal",
+  "name": "Warangal",
+  "state": "Telangana",
+  "sheet_names": [
+   "Warangal",
+   "Hanamkonda"
+  ],
+  "map_codes": [
+   540
+  ]
+ },
+ {
+  "id": "west-tripura",
+  "name": "West Tripura",
+  "state": "Tripura",
+  "sheet_names": [
+   "West Tripura"
+  ],
+  "map_codes": [
+   289
+  ]
+ },
+ {
+  "id": "lucknow",
+  "name": "Lucknow",
+  "state": "Uttar Pradesh",
+  "sheet_names": [
+   "Lucknow"
+  ],
+  "map_codes": [
+   157
+  ]
+ },
+ {
+  "id": "agra",
+  "name": "Agra",
+  "state": "Uttar Pradesh",
+  "sheet_names": [
+   "Agra"
+  ],
+  "map_codes": [
+   146
+  ]
+ },
+ {
+  "id": "kanpur-nagar",
+  "name": "Kanpur Nagar",
+  "state": "Uttar Pradesh",
+  "sheet_names": [
+   "Kanpur Nagar"
+  ],
+  "map_codes": [
+   164
+  ]
+ },
+ {
+  "id": "meerut",
+  "name": "Meerut",
+  "state": "Uttar Pradesh",
+  "sheet_names": [
+   "Meerut"
+  ],
+  "map_codes": [
+   138
+  ]
+ },
+ {
+  "id": "dehradun",
+  "name": "Dehradun",
+  "state": "Uttarakhand",
+  "sheet_names": [
+   "Dehradun"
+  ],
+  "map_codes": [
+   60
+  ]
+ },
+ {
+  "id": "nainital",
+  "name": "Nainital",
+  "state": "Uttarakhand",
+  "sheet_names": [
+   "Nainital"
+  ],
+  "map_codes": [
+   66
+  ]
+ },
+ {
+  "id": "kolkata",
+  "name": "Kolkata",
+  "state": "West Bengal",
+  "sheet_names": [
+   "Kolkata"
+  ],
+  "map_codes": [
+   342
+  ]
+ },
+ {
+  "id": "darjeeling",
+  "name": "Darjeeling",
+  "state": "West Bengal",
+  "sheet_names": [
+   "Darjeeling"
+  ],
+  "map_codes": [
+   327
+  ]
+ },
+ {
+  "id": "south-andaman",
+  "name": "South Andaman",
+  "state": "Andaman and Nicobar Islands",
+  "sheet_names": [
+   "South Andaman"
+  ],
+  "map_codes": [
+   640
+  ]
+ },
+ {
+  "id": "chandigarh",
+  "name": "Chandigarh",
+  "state": "Chandigarh",
+  "sheet_names": [
+   "Chandigarh"
+  ],
+  "map_codes": [
+   55
+  ]
+ },
+ {
+  "id": "daman-diu",
+  "name": "Daman and Diu",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "sheet_names": [
+   "Daman",
+   "Diu"
+  ],
+  "map_codes": [
+   495,
+   494
+  ]
+ },
+ {
+  "id": "delhi",
+  "name": "Delhi",
+  "state": "Delhi",
+  "sheet_names": [
+   "Delhi"
+  ],
+  "map_codes": [
+   95,
+   93,
+   94,
+   91,
+   92,
+   90,
+   98,
+   97,
+   96
+  ]
+ },
+ {
+  "id": "srinagar",
+  "name": "Srinagar",
+  "state": "Jammu and Kashmir",
+  "sheet_names": [
+   "Srinagar"
+  ],
+  "map_codes": [
+   10
+  ]
+ },
+ {
+  "id": "leh",
+  "name": "Leh",
+  "state": "Ladakh",
+  "sheet_names": [
+   "Leh"
+  ],
+  "map_codes": [
+   3
+  ]
+ },
+ {
+  "id": "lakshadweep",
+  "name": "Lakshadweep",
+  "state": "Lakshadweep",
+  "sheet_names": [
+   "Lakshadweep"
+  ],
+  "map_codes": [
+   587
+  ]
+ },
+ {
+  "id": "puducherry",
+  "name": "Puducherry",
+  "state": "Puducherry",
+  "sheet_names": [
+   "Puducherry"
+  ],
+  "map_codes": [
+   635
+  ]
+ }
+]
