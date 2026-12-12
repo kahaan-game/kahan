@@ -4,7 +4,7 @@ A daily guessing game: which Indian district is behind these weird but true loca
 
 Each day the game picks one district. You get one vague clue, guess on the map, and every wrong guess unlocks another, easier clue. After each guess you see how far off you were and which way to go. After six guesses (or a correct one) you see the real stories with their sources, a short fact card about the district, and an emoji grid to share.
 
-- Static site in `docs/`, no backend, no accounts, no tracking. It only loads its own files.
+- Static site in `docs/`, no backend, no accounts, no cookies. Besides its own files it loads only the GoatCounter script, which counts page views without identifying anyone.
 - Streaks and stats are kept in the browser's local storage.
 - Practice mode replays earlier days without touching your streak.
 - Clues can be read in English or Hindi.
